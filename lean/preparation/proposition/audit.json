@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Base two is included, and the obstruction direction includes every base congruent to three modulo four.",
+      "clause": "positive",
+      "conclusion": "Nonexistence is equivalent to the base being congruent to three modulo four.",
+      "definitions": "The predicate is exact base-n digit permutation with no leading-zero convention beyond Nat.digits.",
+      "dependencies": "The source proves the obstruction and labels the converse as a conjecture, which the target preserves.",
+      "hypotheses": "A qualifying witness is positive and uses each digit from zero through n minus one exactly once.",
+      "nonvacuity": "The table supplies witnesses in the first bases outside the obstruction class.",
+      "quantifiers": "The target ranges over every integer base n at least two and all positive candidate products.",
+      "scope_and_credit": "Chai Wah Wu states the obstruction theorem and the iff conjecture in OEIS A381266 revision 27.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Base two is included, and the obstruction direction includes every base congruent to three modulo four.",
+      "clause": "product",
+      "conclusion": "Nonexistence is equivalent to the base being congruent to three modulo four.",
+      "definitions": "The predicate is exact base-n digit permutation with no leading-zero convention beyond Nat.digits.",
+      "dependencies": "The source proves the obstruction and labels the converse as a conjecture, which the target preserves.",
+      "hypotheses": "A qualifying witness is positive and uses each digit from zero through n minus one exactly once.",
+      "nonvacuity": "The table supplies witnesses in the first bases outside the obstruction class.",
+      "quantifiers": "The target ranges over every integer base n at least two and all positive candidate products.",
+      "scope_and_credit": "Chai Wah Wu states the obstruction theorem and the iff conjecture in OEIS A381266 revision 27.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Base two is included, and the obstruction direction includes every base congruent to three modulo four.",
+      "clause": "digits",
+      "conclusion": "Nonexistence is equivalent to the base being congruent to three modulo four.",
+      "definitions": "The predicate is exact base-n digit permutation with no leading-zero convention beyond Nat.digits.",
+      "dependencies": "The source proves the obstruction and labels the converse as a conjecture, which the target preserves.",
+      "hypotheses": "A qualifying witness is positive and uses each digit from zero through n minus one exactly once.",
+      "nonvacuity": "The table supplies witnesses in the first bases outside the obstruction class.",
+      "quantifiers": "The target ranges over every integer base n at least two and all positive candidate products.",
+      "scope_and_credit": "Chai Wah Wu states the obstruction theorem and the iff conjecture in OEIS A381266 revision 27.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Base two is included, and the obstruction direction includes every base congruent to three modulo four.",
+      "clause": "once",
+      "conclusion": "Nonexistence is equivalent to the base being congruent to three modulo four.",
+      "definitions": "The predicate is exact base-n digit permutation with no leading-zero convention beyond Nat.digits.",
+      "dependencies": "The source proves the obstruction and labels the converse as a conjecture, which the target preserves.",
+      "hypotheses": "A qualifying witness is positive and uses each digit from zero through n minus one exactly once.",
+      "nonvacuity": "The table supplies witnesses in the first bases outside the obstruction class.",
+      "quantifiers": "The target ranges over every integer base n at least two and all positive candidate products.",
+      "scope_and_credit": "Chai Wah Wu states the obstruction theorem and the iff conjecture in OEIS A381266 revision 27.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Base two is included, and the obstruction direction includes every base congruent to three modulo four.",
+      "clause": "absence",
+      "conclusion": "Nonexistence is equivalent to the base being congruent to three modulo four.",
+      "definitions": "The predicate is exact base-n digit permutation with no leading-zero convention beyond Nat.digits.",
+      "dependencies": "The source proves the obstruction and labels the converse as a conjecture, which the target preserves.",
+      "hypotheses": "A qualifying witness is positive and uses each digit from zero through n minus one exactly once.",
+      "nonvacuity": "The table supplies witnesses in the first bases outside the obstruction class.",
+      "quantifiers": "The target ranges over every integer base n at least two and all positive candidate products.",
+      "scope_and_credit": "Chai Wah Wu states the obstruction theorem and the iff conjecture in OEIS A381266 revision 27.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Base two is included, and the obstruction direction includes every base congruent to three modulo four.",
+      "clause": "equivalence",
+      "conclusion": "Nonexistence is equivalent to the base being congruent to three modulo four.",
+      "definitions": "The predicate is exact base-n digit permutation with no leading-zero convention beyond Nat.digits.",
+      "dependencies": "The source proves the obstruction and labels the converse as a conjecture, which the target preserves.",
+      "hypotheses": "A qualifying witness is positive and uses each digit from zero through n minus one exactly once.",
+      "nonvacuity": "The table supplies witnesses in the first bases outside the obstruction class.",
+      "quantifiers": "The target ranges over every integer base n at least two and all positive candidate products.",
+      "scope_and_credit": "Chai Wah Wu states the obstruction theorem and the iff conjecture in OEIS A381266 revision 27.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bccb411416c0f40ee2a6c1e8147cddbbf76486ad7b06314e7aa68f570811b926",
+  "repository": "lean4human/L4H-20261224-210131-062C-WuPandigitalProductConjecture",
+  "reviewer_operation": "site-review-4yLsEsOgnRAUK1QFNwtRALLyg9KHI1bH_oBNaLv4gF8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete assigned point was compared with the fixed OEIS revision, the exact Lean material and independent arithmetic checks. All domains, definitions, hypotheses, conclusions, boundaries, nonvacuity, dependencies and credit are covered.",
+  "source_digest": "d2bfe56054fad37cb84796693e4b85b71980fde9b0611cf3de927f86299a76f2",
+  "target_id": "proposition"
+}

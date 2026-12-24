@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "positive integer m",
+      "id": "positive",
+      "lean_fragment": "0 < m",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "m*(m+1) is written in base n",
+      "id": "product",
+      "lean_fragment": "Nat.digits n (m * (m + 1))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "every single digit",
+      "id": "digits",
+      "lean_fragment": "List.range n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly once",
+      "id": "once",
+      "lean_fragment": "(Nat.digits n (m * (m + 1))).Perm (List.range n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "0 if no such number exists",
+      "id": "absence",
+      "lean_fragment": "¬ ∃ m : ℕ, allDigits n m",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) = 0 if and only if n==3 (mod 4)",
+      "id": "equivalence",
+      "lean_fragment": "∀ n : ℕ, 2 ≤ n → ((¬ ∃ m : ℕ, allDigits n m) ↔ n % 4 = 3)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-47b5d8f64400f96d58c690d2bda3c445813a0ac5",
+  "reading": {
+    "en": {
+      "contribution": "The source proves one direction and states the converse as a conjecture. The table gives finite positive witnesses and zero entries through base twenty-nine.",
+      "credit": "Chai Wah Wu proved the obstruction and proposed the full equivalence in March 2025 in the entry by Daniel Mondot and Ali Sada.",
+      "motivation": "Wu proves that every base congruent to three modulo four has value zero. Are these exactly all zero values for integer bases at least two?",
+      "statement": "Let $n\\ge 2$ be an integer. A positive integer $m$ qualifies if the ordinary base-$n$ expansion of $m(m+1)$ contains every digit $0,1,\\ldots,n-1$ exactly once. Let $a(n)$ be the least such $m$, or $0$ if no such $m$ exists.\n\nIs $a(n)=0$ if and only if $n\\equiv3\\pmod 4$ for every integer base $n\\ge2$? Equivalently, does every other base admit a positive qualifying $m$?",
+      "title": "Wu’s conjecture on bases admitting a product of consecutive integers that uses every digit once"
+    },
+    "zh": {
+      "contribution": "原文证明了一个方向，并把逆命题写成猜想。数表给出二到二十九进制的有限正例和零值。",
+      "credit": "在 Daniel Mondot 和 Ali Sada 的条目中，Chai Wah Wu 于 2025 年 3 月证明了无解的充分条件，并提出它也是必要条件的猜想。",
+      "motivation": "Wu 证明所有除以四余三的进制的值都为零。对不小于二的整数进制，这些是否正好是全部零值？",
+      "statement": "设 $n\\ge 2$ 为整数。若正整数 $m$ 的乘积 $m(m+1)$ 在通常的 $n$ 进制表示中恰好包含数码 $0,1,\\ldots,n-1$ 各一次，就称 $m$ 合格。记 $a(n)$ 为最小的合格正整数，若不存在则记为 $0$。\n\n对于每个整数进制 $n\\ge2$，是否有 $a(n)=0$ 当且仅当 $n\\equiv3\\pmod 4$？等价地，其他每个进制是否都存在正的合格 $m$？",
+      "title": "Wu 关于哪些进制中连续整数之积能恰好用遍全部数码的猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261224-210131-062C-WuPandigitalProductConjecture",
+  "review_scope": {
+    "boundary_cases": "The all-digit condition is a permutation of the range from zero through the base minus one. The zero convention is exact and the conjecture has no finite cutoff.",
+    "correspondence": {
+      "conclusion": "For every n at least two, there is a positive integer whose consecutive product uses every digit from zero through n minus one exactly once if and only if n is not congruent to three modulo four.",
+      "correspondence": "The list from zero through the maximum digit has length equal to the base. Permutation enforces every required occurrence. Reading the digit expansion in reverse order preserves the condition. The input is positive. The all-digit condition is a permutation of the range from zero through the base minus one. The zero convention is exact and the conjecture has no finite cutoff.",
+      "definitions": "Use ordinary positional notation without leading zeros. Every digit from zero through the base minus one must appear once. A zero table entry signifies nonexistence.",
+      "hypotheses": "Every integer base n at least two, with the all-digit condition from the definition.",
+      "reviewer": "site-review-4yLsEsOgnRAUK1QFNwtRALLyg9KHI1bH_oBNaLv4gF8",
+      "scope": "The all-digit condition is a permutation of the range from zero through the base minus one. The zero convention is exact and the conjecture has no finite cutoff.",
+      "source_statement": "Let $n\\ge 2$ be an integer. A positive integer $m$ qualifies if the ordinary base-$n$ expansion of $m(m+1)$ contains every digit $0,1,\\ldots,n-1$ exactly once. Let $a(n)$ be the least such $m$, or $0$ if no such $m$ exists.\n\nIs $a(n)=0$ if and only if $n\\equiv3\\pmod 4$ for every integer base $n\\ge2$? Equivalently, does every other base admit a positive qualifying $m$?"
+    },
+    "dependencies": "Natural order, multiplication, remainders, digit expansions and list permutations.",
+    "domains": "Use ordinary positional notation without leading zeros. Every digit from zero through the base minus one must appear once. A zero table entry signifies nonexistence.",
+    "nonvacuity": "Base two has witness one. Base three is the first excluded base. The table includes the boundary bases through twenty-nine.",
+    "preparer": "site-publication-47b5d8f64400f96d58c690d2bda3c445813a0ac5",
+    "reviewer": "site-review-4yLsEsOgnRAUK1QFNwtRALLyg9KHI1bH_oBNaLv4gF8",
+    "source_sha256": "d2bfe56054fad37cb84796693e4b85b71980fde9b0611cf3de927f86299a76f2",
+    "target_digest": "ce3619c9678bce60a34a711a094fbc4833ed4e81ef03450d78bf5d15c7bac633"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Chai Wah Wu"
+    ],
+    "locator": "OEIS A381266, revision twenty-seven, lines five through twelve, definition on line five and Wu’s conjecture on line twelve. The offset on line forty-five starts the sequence at base two.",
+    "path": "README.md",
+    "prior_credit": "Chai Wah Wu proved the obstruction and proposed the full equivalence in March 2025 in the entry by Daniel Mondot and Ali Sada.",
+    "revision": "47b5d8f64400f96d58c690d2bda3c445813a0ac5",
+    "sha256": "d2bfe56054fad37cb84796693e4b85b71980fde9b0611cf3de927f86299a76f2"
+  },
+  "source_digest": "d2bfe56054fad37cb84796693e4b85b71980fde9b0611cf3de927f86299a76f2",
+  "sources": {
+    "README.md": {
+      "sha256": "d2bfe56054fad37cb84796693e4b85b71980fde9b0611cf3de927f86299a76f2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Digits.Defs\n\ndef allDigits (n m : ℕ) : Prop :=\n  0 < m ∧ (Nat.digits n (m * (m + 1))).Perm (List.range n)\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 2 ≤ n → ((¬ ∃ m : ℕ, allDigits n m) ↔ n % 4 = 3)\n",
+    "state": "preparing",
+    "target_digest": "ce3619c9678bce60a34a711a094fbc4833ed4e81ef03450d78bf5d15c7bac633"
+  },
+  "target_id": "proposition"
+}
