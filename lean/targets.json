@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261224-210131-062C-WuPandigitalProductConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ce3619c9678bce60a34a711a094fbc4833ed4e81ef03450d78bf5d15c7bac633",
+      "source": {
+        "revision": "47b5d8f64400f96d58c690d2bda3c445813a0ac5",
+        "path": "README.md",
+        "sha256": "d2bfe56054fad37cb84796693e4b85b71980fde9b0611cf3de927f86299a76f2",
+        "authors": [
+          "Chai Wah Wu"
+        ],
+        "locator": "OEIS A381266, revision twenty-seven, lines five through twelve, definition on line five and Wu’s conjecture on line twelve. The offset on line forty-five starts the sequence at base two.",
+        "prior_credit": "Chai Wah Wu proved the obstruction and proposed the full equivalence in March 2025 in the entry by Daniel Mondot and Ali Sada."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge 2$ be an integer. A positive integer $m$ qualifies if the ordinary base-$n$ expansion of $m(m+1)$ contains every digit $0,1,\\ldots,n-1$ exactly once. Let $a(n)$ be the least such $m$, or $0$ if no such $m$ exists.\n\nIs $a(n)=0$ if and only if $n\\equiv3\\pmod 4$ for every integer base $n\\ge2$? Equivalently, does every other base admit a positive qualifying $m$?",
+          "title": "Wu’s conjecture on bases admitting a product of consecutive integers that uses every digit once",
+          "value": "The source proves one direction and states the converse as a conjecture. The table gives finite positive witnesses and zero entries through base twenty-nine."
+        },
+        "zh": {
+          "statement": "设 $n\\ge 2$ 为整数。若正整数 $m$ 的乘积 $m(m+1)$ 在通常的 $n$ 进制表示中恰好包含数码 $0,1,\\ldots,n-1$ 各一次，就称 $m$ 合格。记 $a(n)$ 为最小的合格正整数，若不存在则记为 $0$。\n\n对于每个整数进制 $n\\ge2$，是否有 $a(n)=0$ 当且仅当 $n\\equiv3\\pmod 4$？等价地，其他每个进制是否都存在正的合格 $m$？",
+          "title": "Wu 关于哪些进制中连续整数之积能恰好用遍全部数码的猜想",
+          "value": "原文证明了一个方向，并把逆命题写成猜想。数表给出二到二十九进制的有限正例和零值。"
+        }
+      }
+    }
+  }
 }
