@@ -14,6 +14,17 @@ The base-33 digits from most to least significant are
 
 Lean verifies `wu_base_thirty_three_witness` using the admitted `allDigits` predicate. The ordered prefix search first found this witness in its third batch, after 184,363,251,914 residue checks across all three batches. Every qualifying product has 33 distinct digits and its multiplier is congruent to 15 or 16 modulo 32. [OEIS A381266](https://oeis.org/A381266)
 
+## Minimum scan
+
+A separate continuous exact-arithmetic scan started at 1979886646639159770448926, the least
+multiplier whose product can reach the smallest base-33 pandigital number.
+It checked all 358,660,499,397 smaller multipliers satisfying the digit-sum
+congruence and found no qualifying value below the witness. This establishes
+the minimum computationally. The Lean declaration verifies existence.
+
+Compile `verify-base-thirty-three.cpp` with a C++20 compiler linked against
+`gmpxx` and `gmp`. Run the executable with arguments `33 1979886646644898338439280`.
+
 ## Replay
 
 Compile `scan-pandigital-base.cpp` as `scan-pandigital-base` with a C++20 compiler and link `gmpxx` and `gmp`. Run the three batches in this directory.
